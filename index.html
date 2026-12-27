@@ -316,13 +316,12 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;mix-blend-mod
 </style>
 <style>
 .cards .startlink .num{padding-right:0}
-.cards .tile-eucalyptus .go{position:static;align-self:flex-start;width:fit-content;margin-top:14px}
 .startlink .go{display:flex;align-items:center;gap:6px;position:absolute;top:12px;right:15px;background:#355257;color:#fffefa;font:500 12px/1.4 Poppins, sans-serif;border-radius:24px;padding:9px 14px}
 .startlink:hover .go{background:#244447}
 .startlink .go svg{transition:transform .2s}
 .startlink:hover svg{transform:translateX(3px)}
 @media(max-width:365px){.startlink .go{font-size:11px;padding:7px 9px;right:10px}.startlink .num{letter-spacing:.06em}.cards .startlink{padding-left:13px}#starterliste nav span{font-size:14px}}
-</style></head>
+</style><style>.cards{grid-auto-rows:auto!important;grid-template-rows:auto auto!important}.lists .lrow{display:flex;justify-content:space-between;align-items:center;gap:12px;background:#fcfbf7;border-radius:12px;padding:13px 15px;margin-top:10px;color:#355257;text-decoration:none}.lists .lrow b{display:block;font:600 15px/1.4 Poppins,sans-serif}.lists .lrow small{display:block;font:400 12px/1.5 Poppins,sans-serif;margin-top:2px}.lists .lrow i{font-style:normal;font-size:18px}.lists h3+p{margin-bottom:8px}@media(min-width:721px){.cards>.feature:nth-child(2){grid-column:2!important;grid-row:1/span 2!important}.cards>.feature:nth-child(3){grid-column:1!important;grid-row:2!important}}</style></head>
 <body>
 <div class="wrap">
 <header class="top"><a href="#" class="brand"><img src="logo.svg" alt="Naturally Realigned Logo" width="58" height="58"><span>Naturally Realigned</span></a><span class="topnote">Gesundheit · Non-Toxic · Longevity</span></header>
@@ -334,8 +333,8 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;mix-blend-mod
 <section id="entdecken" class="section"><div class="section-head"><div><div class="kicker">Auf einen Blick</div><h2>Entdecke mehr.</h2></div><p class="small-note">Aktuelles, kommende Inhalte und Möglichkeiten zur Zusammenarbeit.</p></div>
 <div class="cards">
 <a class="feature tile-petrol" href="#" id="collab-link"><span class="num">01 / ZUSAMMENARBEIT</span><span class="arrow"><svg class="fine-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Zusammen<br>wirken.</h3><p>Du möchtest mit Naturally Realigned zusammenarbeiten?</p></div></a>
-<a class="feature tile-mint startlink" href="/starterliste/"><span class="num">02 / KOSTENLOS</span><div><h3>Der bewusste<br>Start.</h3><p>10 Swaps, die ich gerne schon vor 10 Jahren gemacht hätte.</p></div><span class="go">Zum Starter-Kit <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
-<a class="feature tile-eucalyptus startlink" href="/activewear/" style="background-color:#8EADA0;color:#fffefa"><span class="num">03 / AUSBLICK</span><div><h3>Hier wächst<br>etwas.</h3><p>Hier entsteht nach und nach mehr Raum für Empfehlungen, Wissen und eigene Projekte.</p><span class="go">Zur Activewear-Liste <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></a>
+<div class="feature tile-mint lists"><span class="num">02 / HIER STARTEN</span><div><h3>Der bewusste<br>Start.</h3><p>Hier findest du meine Listen.</p><a class="lrow" href="/starterliste/"><span><b>Starter-Kit</b><small>10 Swaps, die ich gerne schon vor 10 Jahren gemacht hätte.</small></span><i aria-hidden="true">→</i></a><a class="lrow" href="/activewear/"><span><b>Activewear-Liste</b><small>Welche Leggings ich wirklich trage</small></span><i aria-hidden="true">→</i></a><a class="lrow" href="/favoriten/"><span><b>Non-Toxic-Favoriten</b><small>Was du wirklich bei mir zuhause findest.</small></span><i aria-hidden="true">→</i></a></div></div>
+<div class="feature tile-eucalyptus" style="background-color:#8EADA0;color:#fffefa"><span class="num">03 / AUSBLICK</span><div><h3>Hier wächst<br>etwas.</h3><p>Hier entsteht nach und nach mehr Raum für Empfehlungen, Wissen und eigene Projekte.</p><span class="soon">In Planung</span></div></div>
 </div></section>
 </main></div>
 <div class="quote-band"><p class="quote">Question <span>the ordinary.</span></p></div>
