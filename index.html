@@ -314,7 +314,14 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;mix-blend-mod
  .hero-title-row .hero-wave{position:absolute;left:auto;right:0;top:auto;bottom:8px;width:56%;height:auto;z-index:auto}
 }
 </style>
-</head>
+<style>
+.cards .startlink .num{padding-right:0}
+.startlink .go{display:flex;align-items:center;gap:6px;position:absolute;top:12px;right:15px;background:#355257;color:#fffefa;font:500 12px/1.4 Poppins, sans-serif;border-radius:24px;padding:9px 14px}
+.startlink:hover .go{background:#244447}
+.startlink .go svg{transition:transform .2s}
+.startlink:hover svg{transform:translateX(3px)}
+@media(max-width:365px){.startlink .go{font-size:11px;padding:7px 9px;right:10px}.startlink .num{letter-spacing:.06em}.cards .startlink{padding-left:13px}#starterliste nav span{font-size:14px}}
+</style></head>
 <body>
 <div class="wrap">
 <header class="top"><a href="#" class="brand"><img src="logo.svg" alt="Naturally Realigned Logo" width="58" height="58"><span>Naturally Realigned</span></a><span class="topnote">Gesundheit · Non-Toxic · Longevity</span></header>
@@ -326,7 +333,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;mix-blend-mod
 <section id="entdecken" class="section"><div class="section-head"><div><div class="kicker">Auf einen Blick</div><h2>Entdecke mehr.</h2></div><p class="small-note">Aktuelles, kommende Inhalte und Möglichkeiten zur Zusammenarbeit.</p></div>
 <div class="cards">
 <a class="feature tile-petrol" href="#" id="collab-link"><span class="num">01 / ZUSAMMENARBEIT</span><span class="arrow"><svg class="fine-arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><h3>Zusammen<br>wirken.</h3><p>Du möchtest mit Naturally Realigned zusammenarbeiten?</p></div></a>
-<div class="feature disabled tile-mint"><span class="num">02 / IN VORBEREITUNG</span><div><h3>Der bewusste<br>Start.</h3><p>Meine Non-Toxic Starterliste ist in Vorbereitung.</p><span class="soon">Bald verfügbar</span></div></div>
+<a class="feature tile-mint startlink" href="/starterliste/"><span class="num">02 / KOSTENLOS</span><div><h3>Der bewusste<br>Start.</h3><p>10 Swaps, die ich gerne schon vor 10 Jahren gemacht hätte.</p></div><span class="go">Zum Starter-Kit <svg viewBox="0 0 24 24" width="17" height="17" fill="none" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
 <div class="feature tile-eucalyptus" style="background-color:#8EADA0;color:#fffefa"><span class="num">03 / AUSBLICK</span><div><h3>Hier wächst<br>etwas.</h3><p>Hier entsteht nach und nach mehr Raum für Empfehlungen, Wissen und eigene Projekte.</p><span class="soon">In Planung</span></div></div>
 </div></section>
 </main></div>
